@@ -1,0 +1,813 @@
+/* 招生輪播：樣式只作用在這個 carousel，不影響導覽列與視窗 */
+#carouselExampleCaptions {
+    --enroll-ink: #f4f7f4;
+    --enroll-accent: #d7e4a8;
+    --enroll-btn: #e7f0c8;
+    --enroll-btn-ink: #1c2a22;
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+#carouselExampleCaptions .carousel-item {
+    position: relative;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* 左深右淺，讓左側文案清楚，右側照片仍看得到 */
+#carouselExampleCaptions .carousel-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(17, 28, 24, 0.88) 0%, rgba(17, 28, 24, 0.62) 34%, rgba(17, 28, 24, 0.18) 68%, rgba(17, 28, 24, 0) 100%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+#carouselExampleCaptions .enroll-caption {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 0;
+    color: var(--enroll-ink);
+}
+
+#carouselExampleCaptions .enroll-copy {
+    max-width: 38rem;
+    padding: 1.5rem 0;
+}
+
+#carouselExampleCaptions .enroll-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0 0 0.9rem;
+    padding: 0.28rem 0.7rem;
+    border: 1px solid var(--enroll-accent);
+    border-radius: 999px;
+    color: var(--enroll-accent);
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+#carouselExampleCaptions .enroll-title {
+    margin: 0 0 0.9rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(2rem, 4.2vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    text-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+#carouselExampleCaptions .enroll-key {
+    color: var(--enroll-accent);
+}
+
+#carouselExampleCaptions .enroll-lead {
+    margin: 0 0 1.4rem;
+    max-width: 36rem;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: rgba(244, 247, 244, 0.92);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+#carouselExampleCaptions .enroll-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 0;
+    border-radius: 8px;
+    padding: 0.75rem 1.2rem;
+    background: var(--enroll-btn);
+    color: var(--enroll-btn-ink);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#carouselExampleCaptions .enroll-btn:hover {
+    background: #f4f8df;
+    transform: translateY(-2px);
+    color: var(--enroll-btn-ink);
+}
+
+#carouselExampleCaptions .enroll-btn:active {
+    transform: translateY(1px);
+}
+
+/* 三張各自的重點色，遮罩維持同一套深色 */
+#carouselExampleCaptions .enroll-theme-front {
+    --enroll-accent: #9fd9cf;
+    --enroll-btn: #d7f3ee;
+    --enroll-btn-ink: #12332f;
+}
+
+#carouselExampleCaptions .enroll-theme-data {
+    --enroll-accent: #f0c36a;
+    --enroll-btn: #f8e2b0;
+    --enroll-btn-ink: #3a2a10;
+}
+
+#carouselExampleCaptions .carousel-control-prev,
+#carouselExampleCaptions .carousel-control-next,
+#carouselExampleCaptions .carousel-indicators {
+    z-index: 3;
+}
+
+@media (max-width: 767.98px) {
+    #carouselExampleCaptions .enroll-copy {
+        max-width: 100%;
+        padding: 4.5rem 0 3.5rem;
+    }
+
+    #carouselExampleCaptions .enroll-lead {
+        font-size: 0.95rem;
+        line-height: 1.65;
+    }
+
+    #carouselExampleCaptions .enroll-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #carouselExampleCaptions .enroll-btn,
+    #carouselExampleCaptions .enroll-btn:hover,
+    #carouselExampleCaptions .enroll-btn:active {
+        transition: none;
+        transform: none;
+    }
+}
+
+/* S04 品牌歷程：色彩沿用輪播的墨綠、葉綠色與襯線標題，樣式只作用在 #s04 */
+#s04 {
+    --s04-ink: #1c2a22;
+    --s04-muted: #5c6b64;
+    --s04-paper: #f4f7f4;
+    --s04-accent: #d7e4a8;
+    --s04-deep: #14352c;
+    background: var(--s04-paper);
+    color: var(--s04-ink);
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+#s04 .col-md-4 {
+    display: flex;
+}
+
+#s04 .s04-visual {
+    position: relative;
+    flex: 1 1 auto;
+    width: 100%;
+    height: 100%;
+    background-position: center center;
+    background-size: cover;
+    
+}
+
+/* 照片下方漸層，標語不會蓋住人物的臉 */
+#s04 .s04-visual-mask {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.75rem;
+    background: linear-gradient(180deg, rgba(17, 28, 24, 0.05) 28%, rgba(17, 28, 24, 0.82) 100%);
+    color: #f4f7f4;
+}
+
+#s04 .s04-visual-en {
+    margin: 0 0 0.35rem;
+    color: var(--s04-accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+#s04 .s04-visual-line {
+    margin: 0;
+    font-family: "Noto Serif TC", serif;
+    font-size: 1.65rem;
+    line-height: 1.3;
+}
+
+#s04 .s04-body {
+    padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 4vw, 3.5rem);
+}
+
+#s04 .s04-en {
+    margin: 0 0 0.7rem;
+    color: #3d6b58;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+#s04 .s04-title {
+    margin: 0 0 1.5rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+
+#s04 .s04-key {
+    color: #2f6a52;
+}
+
+#s04 .s04-story+.s04-story {
+    margin-top: 1.15rem;
+}
+
+#s04 .s04-story h3 {
+    margin: 0 0 0.3rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+#s04 .s04-story h3 i {
+    margin-right: 0.4rem;
+    color: #2f6a52;
+}
+
+#s04 .s04-story p {
+    margin: 0;
+    max-width: 42rem;
+    color: var(--s04-muted);
+    line-height: 1.8;
+}
+
+#s04 .s04-stats {
+    margin-top: 2.25rem;
+}
+
+#s04 .s04-stat {
+    height: 100%;
+    padding: 1.15rem 1rem 1.2rem;
+    border: 1px solid #d5ded8;
+    border-radius: 12px;
+    background: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#s04 .s04-stat:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(20, 53, 44, 0.08);
+}
+
+#s04 .s04-stat i {
+    color: #2f6a52;
+    font-size: 1.15rem;
+}
+
+#s04 .s04-stat-name {
+    margin: 0.55rem 0 0.35rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+#s04 .s04-figure {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+    margin: 0;
+    color: var(--s04-deep);
+}
+
+/* 外觀與 script 用的 class 分開，但共用同一組數字樣式。
+   只改 class 名稱時，字級與襯線字仍會留在這個數字上。 */
+#s04 .s04-count,
+#s04 .s04-count01,
+#s04 .s04-count02,
+#s04 .s04-count03,
+#s04 .s04-count04 {
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(2rem, 3vw, 2.7rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+#s04 .s04-unit {
+    color: var(--s04-muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+@media (max-width: 767.98px) {
+    #s04 .s04-visual {
+        min-height: 46vh;
+    }
+
+    #s04 .s04-stat {
+        margin-bottom: 0.75rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #s04 .s04-stat,
+    #s04 .s04-stat:hover {
+        transition: none;
+        transform: none;
+    }
+}
+
+/* S05 門風：沿用墨綠與襯線標題，樣式只作用在 #s05 */
+#s05 {
+    --s05-ink: #1c2a22;
+    --s05-muted: #5c6b64;
+    --s05-paper: #ffffff;
+    --s05-accent: #2f6a52;
+    background: var(--s05-paper);
+    color: var(--s05-ink);
+    font-family: "Noto Sans TC", sans-serif;
+    padding: clamp(3rem, 6vw, 5rem) 0;
+}
+
+#s05 .s05-en {
+    margin: 0 0 0.45rem;
+    color: var(--s05-accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-align: center;
+}
+
+#s05 .s05-title {
+    margin: 0 0 2rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 700;
+    text-align: center;
+}
+
+#s05 .s05-card {
+    height: 100%;
+    padding: 2rem 1.5rem 1.75rem;
+    border: 1px solid #d5ded8;
+    border-radius: 16px;
+    background: #f4f7f4;
+    text-align: center;
+}
+
+#s05 .s05-card i {
+    color: var(--s05-accent);
+    font-size: 2.6rem;
+}
+
+#s05 .s05-card h3 {
+    margin: 1rem 0 0.75rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+}
+
+#s05 .s05-card p {
+    margin: 0 auto;
+    max-width: 28rem;
+    color: var(--s05-muted);
+    line-height: 1.85;
+}
+
+/* S06 門派理念：左圖右文，色彩沿用墨綠與襯線標題，樣式只作用在 #s06 */
+#s06 {
+    --s06-ink: #1c2a22;
+    --s06-muted: #5c6b64;
+    --s06-paper: #f4f7f4;
+    --s06-accent: #2f6a52;
+    background: var(--s06-paper);
+    color: var(--s06-ink);
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+#s06 .s06-visual {
+    min-height: 46vh;
+    background-position: center center;
+}
+
+#s06 .s06-body {
+    padding: clamp(2.5rem, 5vw, 4.5rem) 0;
+}
+
+#s06 .s06-en {
+    margin: 0 0 0.5rem;
+    color: var(--s06-accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+#s06 .s06-title {
+    margin: 0 0 1rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+#s06 .s06-lead {
+    margin: 0 0 1.4rem;
+    max-width: 38rem;
+    color: var(--s06-muted);
+    line-height: 1.9;
+}
+
+#s06 .s06-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    border-radius: 8px;
+    padding: 0.7rem 1.15rem;
+    background: #e7f0c8;
+    color: #1c2a22;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#s06 .s06-more:hover {
+    background: #f4f8df;
+    color: #1c2a22;
+}
+
+#s06 .s06-points {
+    margin-top: 1.75rem;
+}
+
+#s06 .s06-point {
+    height: 100%;
+    padding-top: 0.9rem;
+    border-top: 2px solid #d7e4a8;
+}
+
+#s06 .s06-point h3 {
+    margin: 0 0 0.45rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+#s06 .s06-point p {
+    margin: 0;
+    color: var(--s06-muted);
+    line-height: 1.85;
+}
+
+/* 電腦版左側照片貼齊區塊，高度跟著右側文字 */
+@media (min-width: 768px) {
+    #s06 .s06-visual {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 41.666%;
+        min-height: 0;
+    }
+}
+
+/* S07 教習團隊：頭像固定尺寸，樣式只作用在 #s07 */
+#s07 {
+    --s07-ink: #1c2a22;
+    --s07-muted: #5c6b64;
+    --s07-accent: #2f6a52;
+    background: #ffffff;
+    color: var(--s07-ink);
+    font-family: "Noto Sans TC", sans-serif;
+    padding: clamp(3rem, 6vw, 5rem) 0;
+}
+
+#s07 .s07-en {
+    margin: 0 0 0.45rem;
+    color: var(--s07-accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-align: center;
+}
+
+#s07 .s07-title {
+    margin: 0 0 2.25rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    text-align: center;
+}
+
+#s07 .s07-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    height: 100%;
+    padding: 1.6rem 1.5rem;
+    border: 1px solid #d5ded8;
+    border-radius: 18px;
+    background: #f4f7f4;
+}
+
+/* 空的 div 沒有文字，必須自己有寬高，背景圖才畫得出來 */
+#s07 .s07-avatar {
+    flex: 0 0 12.5rem;
+    width: 12.5rem;
+    height: 12.5rem;
+    border-radius: 16px;
+    background-position: center top;
+    background-size: cover;
+}
+
+#s07 .s07-card h3 {
+    margin: 0 0 0.3rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+#s07 .s07-role {
+    margin: 0 0 0.7rem;
+    color: var(--s07-accent);
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+#s07 .s07-card ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: var(--s07-muted);
+    font-size: 1.05rem;
+    line-height: 1.85;
+}
+
+@media (max-width: 575.98px) {
+    #s07 .s07-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #s07 .s07-avatar {
+        flex-basis: 10rem;
+        width: 10rem;
+        height: 10rem;
+    }
+}
+
+/* S08 課程方案：左文右圖，原價劃線、特價放大。樣式只作用在 #s08 */
+#s08 {
+    --s08-ink: #1c2a22;
+    --s08-muted: #5c6b64;
+    --s08-accent: #2f6a52;
+    position: relative;
+    background: #f4f7f4;
+    color: var(--s08-ink);
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+#s08 .s08-visual {
+    min-height: 46vh;
+    background-position: center center;
+}
+
+#s08 .s08-body {
+    padding: clamp(2.5rem, 5vw, 4.5rem) 0;
+}
+
+#s08 .s08-en {
+    margin: 0 0 0.5rem;
+    color: var(--s08-accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+#s08 .s08-title {
+    margin: 0 0 1.4rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 700;
+}
+
+#s08 .s08-list {
+    margin: 0;
+}
+
+#s08 .s08-list > dt {
+    margin: 1.15rem 0 0.35rem;
+    color: var(--s08-accent);
+    font-weight: 700;
+}
+
+#s08 .s08-list > dd {
+    margin: 0;
+    max-width: 36rem;
+    color: var(--s08-muted);
+    line-height: 1.8;
+}
+
+#s08 .s08-list > dd p {
+    margin: 0 0 0.35rem;
+}
+
+#s08 .s08-price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.75rem 1rem;
+}
+
+#s08 .s08-was {
+    color: #8a9690;
+    font-size: 1.05rem;
+    text-decoration: line-through;
+}
+
+#s08 .s08-now {
+    color: #14352c;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 700;
+    line-height: 1;
+}
+
+#s08 .s08-now small {
+    margin-right: 0.35rem;
+    color: var(--s08-accent);
+    font-family: "Noto Sans TC", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+#s08 .s08-nested {
+    margin: 0.35rem 0 0;
+}
+
+#s08 .s08-nested dt {
+    font-weight: 700;
+    color: var(--s08-ink);
+}
+
+#s08 .s08-nested dd {
+    margin: 0 0 0.35rem;
+}
+
+@media (min-width: 768px) {
+    #s08 .s08-visual {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 41.666%;
+        min-height: 0;
+    }
+}
+
+/* S10 徵才：左右各一張照片卡，樣式只作用在 #s10 */
+#s10 {
+    --s10-ink: #f4f7f4;
+    --s10-card: rgba(17, 32, 28, 0.74);
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+#s10 .s10-panel {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    min-height: 600px;
+    padding: 1.5rem;
+    background-position: center center;
+    background-size: cover;
+}
+
+#s10 .s10-panel-plan {
+    background-position: left center;
+}
+
+#s10 .s10-panel-sales {
+    background-position: right center;
+}
+
+#s10 .s10-card {
+    width: min(100%, 26rem);
+    padding: 1.5rem 1.4rem 1.4rem;
+    border-radius: 16px;
+    background: var(--s10-card);
+    color: var(--s10-ink);
+}
+
+#s10 .s10-badge {
+    display: inline-block;
+    margin: 0 0 0.75rem;
+    padding: 0.22rem 0.7rem;
+    border-radius: 999px;
+    background: #d7e4a8;
+    color: #1c2a22;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+#s10 .s10-card h2 {
+    margin: 0 0 0.8rem;
+    font-family: "Noto Serif TC", serif;
+    font-size: clamp(1.6rem, 2.4vw, 2rem);
+    font-weight: 700;
+}
+
+#s10 .s10-card ul {
+    margin: 0 0 1.15rem;
+    padding-left: 1.15rem;
+    color: rgba(244, 247, 244, 0.92);
+    line-height: 1.8;
+}
+
+#s10 .s10-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.65rem 1.1rem;
+    border-radius: 8px;
+    background: #e7f0c8;
+    color: #1c2a22;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#s10 .s10-btn:hover {
+    background: #f4f8df;
+    color: #1c2a22;
+}
+
+@media (max-width: 767.98px) {
+    #s10 .s10-panel {
+        min-height: 28rem;
+        justify-content: stretch;
+    }
+
+    #s10 .s10-card {
+        width: 100%;
+    }
+}
+
+/* S11 頁尾友站：深色底與葉綠色連結，樣式只作用在 #s11 */
+#s11 {
+    --s11-ink: #f4f7f4;
+    --s11-muted: rgba(244, 247, 244, 0.72);
+    --s11-accent: #d7e4a8;
+    background: #11201c;
+    color: var(--s11-ink);
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+#s11 .s11-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    padding: 1.15rem 0;
+}
+
+#s11 .s11-brand,
+#s11 .s11-addr {
+    margin: 0;
+    color: var(--s11-muted);
+    font-size: 0.92rem;
+}
+
+#s11 .s11-addr i {
+    margin-right: 0.4rem;
+    color: var(--s11-accent);
+}
+
+#s11 .s11-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#s11 .s11-links a {
+    color: var(--s11-ink);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#s11 .s11-links a:hover {
+    color: var(--s11-accent);
+}
+
+@media (max-width: 767.98px) {
+    #s11 .s11-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.35rem 0;
+    }
+}

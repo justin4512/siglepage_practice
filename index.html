@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>光明頂武學班</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/myAll.css">
+    <link rel="icon" href="https://img.icons8.com/?size=100&id=qH2Nm68Nw93v&format=png&color=000000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/sweetalert2.min.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <section id="s01" class="bg-secondary py-2">
+        <div class="container">
+            <div class="text-end wow animate__fadeIn" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">
+                <i class="fa-brands fa-square-facebook text-primary fa-2x"></i>
+                <i class="fa-brands fa-square-x-twitter fa-2x"></i>
+                <i class="fa-brands fa-discord text-info fa-2x"></i>
+                <i class="fa-brands fa-github text-dark fa-2x"></i>
+
+                <i class="ti ti-brand-github"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nav -->
+    <section id="s02" class="py-2">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-dark navbar-dark wow animate__fadeInDown" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"><i class="fa-solid fa-graduation-cap fa-2x"></i></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">
+                                    <i class="fa-solid fa-house"></i>山門</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">
+                                    <i class="fa-solid fa-circle-info"></i>本派</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">
+                                    <i class="fa-solid fa-book-open"></i>武學</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link disabled" aria-disabled="true">
+                                    <i class="fa-solid fa-chalkboard-user"></i>教習</a>
+                            </li>
+                        </ul>
+                        <div>
+                            <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#registerModal"><i
+                                    class="fa-solid fa-user-plus"></i>入門</button>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#loginModal"><i
+                                    class="fa-solid fa-right-to-bracket"></i>回山</button>
+                        </div>
+                    </div>
+
+                </div>
+        </div>
+        </nav>
+        </div>
+    </section>
+
+    <!-- registerModal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header text-bg-warning">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">入門拜帖</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="mb-3">
+                                <label for="uesename" class="form-label">名號</label>
+                                <input type="uesename" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">口令</label>
+                                <input type="password" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="retype-password" class="form-label">再寫一次口令</label>
+                                <input type="retype-password" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">傳書</label>
+                                <input type="email" class="form-control">
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="h2">門規</div>
+                            <p>一、名帖與口令：入門須留下正確名號，並自己保管口令。若名帖被人冒用，立即告知光明頂。</p>
+
+                            <p>二、個人資料：本派只在傳功、名冊與活動通知所需的範圍內使用個人資料，並依相關法令辦理。</p>
+
+                            <p>三、門內規矩：不得借本站做違法之事、散佈不實、攻擊系統或侵害他人。違者可視情節暫停或取消入門資格。</p>
+
+                            <p>四、武學與課務：課程、招生與活動以本派最新公告為準。若課表或時辰有改動，會另行通知。</p>
+
+                            <p>五、門規修改：本派得修訂門規並公告於山門。入門或繼續使用前，請先讀過。若有疑問，可循本派聯絡管道詢問。
+                            </p>
+                            <div class="form-check form-switch">
+                                <input type="checkbox" name="" id="" class="form-check-input">
+                                <label for="" class="form-check-label">我已讀過門規</label>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="modal-footer d-flex">
+                    <a href="#" class="me-auto text-decoration-none" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">已有名帖，回山</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary">送出</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- loginModal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-sm">
+            <div class="modal-content">
+                <div class="modal-header text-bg-success">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">回山</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col">
+                            <div class="mb-3">
+                                <label for="uesename" class="form-label">名號</label>
+                                <input type="uesename" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">口令</label>
+                                <input type="password" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer d-flex">
+                    <a href="#" class="me-auto2 text-decoration-none" data-bs-toggle="modal"
+                        data-bs-target="#registerModal">還沒名帖，前往入門</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary">送出</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- S03播：保留原本的切換機制、背景圖與 88vh 高度 -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="第 1 張招生廣告"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="第 2 張招生廣告"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="第 3 張招生廣告"></button>
+        </div>
+        <div class="carousel-inner">
+            <!-- 第 1 張：入門問功 -->
+            <div class="carousel-item bg-img enroll-theme-consult active"
+                style="background-image: url('/images_ai/course-consultation-2lover.png'); height: 88vh">
+                <div class="carousel-caption enroll-caption">
+                    <div class="container">
+                        <div class="enroll-copy">
+                            <p class="enroll-tag wow animate__backInLeft" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1"><i class="fa-solid fa-comments" aria-hidden="true"></i>入門問功</p>
+                            <h2 class="enroll-title wow animate__backInLeft" data-wow-duration="2s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">先上一堂，看清該練<br><span class="enroll-key">哪一門</span></h2>
+                            <p class="enroll-lead wow animate__backInLeft" data-wow-duration="2s" data-wow-delay="0.2s" data-wow-offset="0"  data-wow-iteration="1">
+                                教習先問你的根基、每週能練的時數，以及最想先摸的心法，再訂一個走得下去的起點。課堂從步法、呼吸到能自己拆招。平日與假日都有班，練功城市依你方便的縣市安排，不必一次決定整期課表。
+                            </p>
+                            <button class="enroll-btn wow animate__heartBeat" data-wow-duration="1s" data-wow-delay="3s" data-wow-offset="0"  data-wow-iteration="2" type="button" data-bs-toggle="modal"
+                                data-bs-target="#registerModal">
+                                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>立即入門
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 第 2 張：內功心法。說明文字必須放在這張投影片裡面，才不會疊到上一張 -->
+            <div class="carousel-item bg-img enroll-theme-front"
+                style="background-image: url('/images_ai/course-data-ai-5characters.png'); height: 88vh">
+                <div class="carousel-caption enroll-caption">
+                    <div class="container">
+                        <div class="enroll-copy">
+                            <p class="enroll-tag wow animate__backInLeft" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1"><i class="fa-solid fa-book-open" aria-hidden="true"></i>內功心法</p>
+                            <h2 class="enroll-title wow animate__tada" data-wow-duration="2s" data-wow-delay="1s" data-wow-offset="0"  data-wow-iteration="1">把散功練成<br><span class="enroll-key">站得住</span>的內力</h2>
+                            <p class="enroll-lead wow animate__tada" data-wow-duration="2s" data-wow-delay="1s" data-wow-offset="0" data-wow-iteration="1">九陽神功從調息開始，乾坤大挪移先練借力的時機。每週交一段能自己走完的套路，並把同一套步法練到人多的場子也站得穩。心法筆記和課後提問都會留下，方便你回家再走一次。</p>
+                            <button class="enroll-btn wow animate__tada" data-wow-duration="1s" data-wow-delay="3s" data-wow-offset="0" data-wow-iteration="1" type="button" data-bs-toggle="modal"
+                                data-bs-target="#registerModal">
+                                <i class="fa-solid fa-compass" aria-hidden="true"></i>查看武學
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 第 3 張：招式圖解 -->
+            <div class="carousel-item bg-img enroll-theme-data"
+                style="background-image: url('/images_ai/course-frontend-purplelady.png'); height: 88vh">
+                <div class="carousel-caption enroll-caption">
+                    <div class="container">
+                        <div class="enroll-copy">
+                            <p class="enroll-tag wow animate__backInLeft" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1"><i class="fa-solid fa-scroll" aria-hidden="true"></i>招式圖解</p>
+                            <h2 class="enroll-title wow animate__backInLeft" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">把一套刀法畫成<br><span class="enroll-key">看得懂的圖</span></h2>
+                            <p class="enroll-lead wow animate__backInLeft" data-wow-duration="1s" data-wow-delay="0.4s" data-wow-offset="0" data-wow-iteration="1">用圖把屠龍刀法的發勁、聖火令的步點拆開。課堂拿一招來畫，最後要能講給沒練過的同門聽。從起手到收式的那張圖，都在同一系列練習裡完成。</p>
+                            <button class="enroll-btn wow animate__heartBeat" data-wow-duration="1s" data-wow-delay="0.6s" data-wow-offset="0" data-wow-iteration="1" type="button" data-bs-toggle="modal"
+                                data-bs-target="#registerModal">
+                                <i class="fa-solid fa-user-plus" aria-hidden="true"></i>加入本派
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">上一張</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">下一張</span>
+        </button>
+    </div>
+    <!-- S04招生廣告數據
+    <search id="04">
+        <div class="row">
+            <div class="col-md-4 bg-img" style="background-image: url('/images_ai/course-consultation-hero.png');"></div>
+                <div class="col-md-8">
+                    <div class="h1">西元2020年
+                        <span class="text-success display-4 fw-bold">台中第一家</span>
+                    </div>
+                    <div class="h1">專業補習班</div>
+                    <p>豐功偉業敘述</p>
+                    <p>豐功偉業敘述</p>
+                    <p>豐功偉業敘述</p>
+                    <p>豐功偉業敘述</p>
+                    <div class="row">
+                        <div class="col-sm-6 col-md-3">
+                            <div class="h2">第一志願</div>
+                                <div class="h1 text-danger fw-900">
+                                    <span class="h2">/位</span> </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="h2">第一志願</div>
+                            <div class="h1 text-danger fw-900">
+                                <span class="h2">/位</span> </div
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="h2">第一志願</div>
+                            <div class="h1 text-danger fw-900">
+                                <span class="h2">/位</span> </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="h2">第一志願</div>
+                            <div class="h1 text-danger fw-900">
+                                <span class="h2">/位</span> </div
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </search>
+    -->
+
+    <!-- S04 品牌歷程與教學成果：左圖右文，下方四組數據 -->
+    <section id="s04">
+        <div class="row g-0">
+            <div class="col-md-6">
+                <div class="s04-visual bg-img"
+                    style="background-image: url('/images_ai/course-frontend-purplelady.png');">
+                    <div class="s04-visual-mask">
+                        <p class="s04-visual-en wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">Since西元二〇二〇 · 中原武林</p>
+                        <p class="s04-visual-line wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">光明頂武學班</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="s04-body">
+                    <p class="s04-en wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">光明頂 · 自二〇二〇</p>
+                    <h2 class="s04-title wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">西元 2020 年<br><span class="s04-key">中原武林第一</span>武學補習班</h2>
+
+                    <div class="s04-story wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                        <h3><i class="fa-solid fa-fire" aria-hidden="true"></i>開班</h3>
+                        <p>2020 年春天，我們在中原武林把散落的心法收成能跟著練的課。九陽神功、乾坤大挪移、太極拳不做成厚厚一本秘笈，而是拆成步伐、呼吸和每一週交得出來的小練習。</p>
+                    </div>
+                    <div class="s04-story wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                        <h3><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>教習</h3>
+                        <p>教習來自武當、峨嵋與明教各脈。上課先看根基，站不穩的人不直接接觸聖火令。師資固定帶同一組學員，招式哪裡走樣，當週就改，不把進度推給下一期。</p>
+                    </div>
+                    <div class="s04-story wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                        <h3><i class="fa-solid fa-laptop" aria-hidden="true"></i>練法</h3>
+                        <p>每套武功都有對練、心法筆記和課後提問。九陰真經的入門從步法開始，屠龍刀法先練發勁的時機。數位筆記留下每次對練的修正，學員回家還看得到自己上一招差在哪。</p>
+                    </div>
+                    <div class="s04-story wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                        <h3><i class="fa-solid fa-route" aria-hidden="true"></i>去向</h3>
+                        <p>練完要能自己判斷該不該出招，也能把節奏用回工作和生活。我們陪的是一段看得到的成長：從入門心法，到能教給同門的下一個人。</p>
+                    </div>
+
+                    <div class="row g-3 s04-stats">
+                        <div class="col-sm-6 col-md-3">
+                            <div class="s04-stat wow animate__zoomIn" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                                <i class="fa-solid fa-users" aria-hidden="true"></i>
+                                <p class="s04-stat-name">累計傳授學員</p>
+                                <p class="s04-figure"><span class="s04-count01" id="count1">3500</span>
+                                    <span class="s04-unit">位</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="s04-stat wow animate__zoomIn" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                                <p class="s04-stat-name">武學心法</p>
+                                <p class="s04-figure"><span class="s04-count02" id="count2">80</span><span class="s04-unit">門</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="s04-stat wow animate__zoomIn" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                                <i class="fa-solid fa-user-ninja" aria-hidden="true"></i>
+                                <p class="s04-stat-name">專業教習</p>
+                                <p class="s04-figure"><span class="s04-count03" id="count3">35</span><span class="s04-unit">位</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="s04-stat wow animate__zoomIn" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                                <p class="s04-stat-name">同門滿意度</p>
+                                <p class="s04-figure"><span class="s04-count04" id="count4">98</span><span class="s04-unit">%</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- S05企業精神（原程式保留，不刪除）
+    <section id="s05">
+        <div class="row">
+            <div class="col-md-4 text-center">
+                <i class="fa-solid fa-microscope fa-6x text-warning"></i>
+                <div class="h1 fw-900 my-3 text-success">企業精神01</div>
+                <p>內文產生80個字左右</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <i class="fa-solid fa-microscope fa-6x text-warning"></i>
+                <div class="h1 fw-900 my-3 text-success">企業精神01</div>
+                <p>內文產生80個字左右</p>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- S05 門風：兩則教學習慣，接在品牌歷程後面 -->
+    <section id="s05">
+        <div class="container">
+            <p class="s05-en wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">光明頂 · 門風</p>
+            <h2 class="s05-title wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">怎麼帶一個人練完</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6">
+                    <div class="s05-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                        <i class="fa-solid fa-mountain" aria-hidden="true"></i>
+                        <h3>先看根基</h3>
+                        <p>站不穩的人不直接進聖火令。教習先看步伐與呼吸，確認這一週交得出來，才往下一層心法走。九陽神功從調息開始，乾坤大挪移也先從借力練起，新入門的人不必一次背完整本秘笈。</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="s05-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                        <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+                        <h3>當週就改</h3>
+                        <p>招式哪裡走樣，當週就改，不把進度推給下一期。每回對練都留下心法筆記，屠龍刀法先練發勁的時機，回家仍看得到自己上一招差在哪，同門也能依筆記再走一次。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- S06 門派精神標題（原程式保留，不刪除）
+    <section id="s06" class="position-relative">
+        <div class="row col-md-5 position-absolute top-0 bottom-0"
+            style="background-image: url('/images_ai/course-consultation-hero.png');">
+        </div>
+        <div class="container">
+            <div class="row justify-content-end">
+                <div class="col-md-7 py-5">
+                    <div class="h2 fw-900 text-center">門派精進理念</div>
+                    <p>請AI產生文字內容，約150字。</p>
+                    <button class="btn btn-warning">查看更多</button>
+                    <div class="row mt-3">
+                        <div class="col-md-6">
+                            <div class="h3">門派精神標題01</div>
+                            <p>請AI產生80字左右內容</p>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="h3">門派精神標題02</div>
+                            <p>請AI產生80字左右內容</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- S06 門派精進理念：左側原背景圖，右側理念與兩則做法 -->
+    <section id="s06" class="position-relative">
+        <div class="s06-visual bg-img d-none d-md-block" style="background-image: url('/images_ai/course-frontend-yellowlady.png');"></div>
+        <div class="container">
+            <div class="row justify-content-end">
+                <div class="col-md-7 s06-body">
+                    <p class="s06-en wow animate__fadeInRight" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">光明頂 · 精進</p>
+                    <h2 class="s06-title wow animate__fadeInRight" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">門派精進理念</h2>
+                    <p class="s06-lead wow animate__fadeInRight" data-wow-duration="1s" data-wow-delay="0.25s" data-wow-offset="0" data-wow-iteration="1">光明頂練的不是一招壓過別人，而是把心法練到自己能判斷該不該出招。西元 2020 年在中原武林開班，就把九陽神功、乾坤大挪移與太極拳拆成每週交得出來的練習。聖火令不給站不穩的人，屠龍刀法也先從發勁的時機練起。教習看的是根基有沒有穩、招式有沒有在當週改回來，以及學員最後能不能把這套節奏用回工作和生活。</p>
+                    <a class="s06-more wow animate__fadeInRight" data-wow-duration="1s" data-wow-delay="0.35s" data-wow-offset="0" data-wow-iteration="1" href="#s04">查看更多</a>
+                    <div class="row g-4 s06-points">
+                        <div class="col-md-6">
+                            <div class="s06-point wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                                <h3>心法拆開練</h3>
+                                <p>九陽神功、乾坤大挪移與太極拳不做成一本厚秘笈。每一門先拆成步伐、呼吸和這一週交得出來的小練習，新入門的人照著走，就知道自己進到哪一層，也不必一次背完整套。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="s06-point wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0" data-wow-iteration="1">
+                                <h3>練完能教人</h3>
+                                <p>練完要能自己判斷該不該出招，也能把同一套節奏講給沒練過的同門聽。我們留的是看得到的成長：從入門心法，到能把下一個人帶過同樣的一步，再自己回家走一次。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- S07 團隊介紹（原程式保留，不刪除）
+    <section id="s07">
+        <div class="display-3 text-primary fw-900 text-center my-3">團隊介紹</div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img" style="background-image: url(/images_ai/avatars/avatar-zhao-min.png);
+                    height: 200px; width: 200px; border-radius: 10%;"></div>
+                </div>
+                <div class="ms-4">
+                    <div class="col-md-6">蒙古郡主</div>
+                    <p>AI產生條列式專業能力介紹</p>
+                </div>
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img" style="background-image: url(images_ai/avatars/avatar-zhang-wuji.png);
+                    height: 200px; width: 200px; border-radius: 10%;"></div>
+                </div>
+                <div class="ms-4">
+                    <div class="col-md-6">明教教主</div>
+                    <p>AI產生條列式專業能力介紹</p>
+                </div>
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img" style="background-image: url(/images_ai/avatars/avatar-yellow-clothed-maiden.png);
+                    height: 200px; width: 200px; border-radius: 10%;"></div>
+                </div>
+                <div class="ms-4">
+                    <div class="col-md-6">古墓派掌門人</div>
+                    <p>AI產生條列式專業能力介紹</p>
+                </div>
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img" tyle="background-image: url(images_ai/avatars/avatar-daiqisi.png);
+                    height: 200px; width: 200px; border-radius: 10%;"></div>
+                </div>
+                <div class="ms-4">
+                    <div class="col-md-6">波斯明教聖女</div>
+                    <p>AI產生條列式專業能力介紹</p>
+                </div>
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img" tyle="background-image: url(images_ai/avatars/avatar-zhang-sanfeng.png);
+                    height: 200px; width: 200px; border-radius: 10%;"></div>
+                </div>
+                <div class="ms-4">
+                    <div class="col-md-6">武當派掌門人</div>
+                    <p>AI產生條列式專業能力介紹</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- S07 教習團隊：頭像與條列能力放在同一張卡片 -->
+    <section id="s07">
+        <div class="container">
+            <p class="s07-en wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">光明頂 · 教習</p>
+            <h2 class="s07-title wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">團隊介紹</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <article class="s07-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                        <div class="s07-avatar bg-img" role="img" aria-label="蒙古郡主"
+                            style="background-image: url('/images_ai/avatars/avatar-zhao-min.png');"></div>
+                        <div>
+                            <h3>蒙古郡主</h3>
+                            <p class="s07-role">趙敏 · 問功與拆招</p>
+                            <ul>
+                                <li>先看對手破綻，再決定這一招出不出。</li>
+                                <li>帶心法筆記，把當週修正寫成回家還看得懂的紀錄。</li>
+                                <li>依資質安排九陽神功或乾坤大挪移入門步伐。</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="s07-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                        <div class="s07-avatar bg-img" role="img" aria-label="明教教主"
+                            style="background-image: url('/images_ai/avatars/avatar-zhang-wuji.png');"></div>
+                        <div>
+                            <h3>明教教主</h3>
+                            <p class="s07-role">張無忌 · 內功主課</p>
+                            <ul>
+                                <li>九陽神功從調息教起，乾坤大挪移先練借力。</li>
+                                <li>同一組學員帶到結業，招式走樣當週就改。</li>
+                                <li>目標是自己能判斷該不該出招，而不是多背一套拳。</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="s07-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                        <div class="s07-avatar bg-img" role="img" aria-label="古墓派掌門人"
+                            style="background-image: url('/images_ai/avatars/avatar-yellow-clothed-maiden.png');"></div>
+                        <div>
+                            <h3>古墓派掌門人</h3>
+                            <p class="s07-role">小龍女 · 身法與輕功</p>
+                            <ul>
+                                <li>玉女心經先練呼吸和落點，不先追求速度。</li>
+                                <li>適合已經站得穩、想把身法練細的學員。</li>
+                                <li>課堂以慢速對練為主，不把進度推到下一期。</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="s07-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                        <div class="s07-avatar bg-img" role="img" aria-label="波斯明教聖女"
+                            style="background-image: url('/images_ai/avatars/avatar-daiqisi.png');"></div>
+                        <div>
+                            <h3>波斯明教聖女</h3>
+                            <p class="s07-role">黛綺絲 · 聖火令圖解</p>
+                            <ul>
+                                <li>聖火令從步點教起，站不穩的人先不進這門。</li>
+                                <li>把招式畫成圖，讓沒練過的同門也聽得懂。</li>
+                                <li>負責進階對練，課後提問會留在同一份筆記。</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="s07-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                        <div class="s07-avatar bg-img" role="img" aria-label="武當派掌門人"
+                            style="background-image: url('/images_ai/avatars/avatar-zhang-sanfeng.png');"></div>
+                        <div>
+                            <h3>武當派掌門人</h3>
+                            <p class="s07-role">張三丰 · 太極與收式</p>
+                            <ul>
+                                <li>太極拳從鬆沉與聽勁開始，不先教發力。</li>
+                                <li>帶資深學員把節奏用回生活，練完要能教給下一個人。</li>
+                                <li>每期只收根基已穩的一組，當週一起複盤。</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+                <!-- 謝遜原佔位（保留，不刪除）
+                <p class="s07-role">謝遜 · AI發揮</p>
+                <ul>
+                    <li>AI發揮</li>
+                    <li>AI發揮</li>
+                    <li>AI發揮</li>
+                </ul>
+                -->
+                <div class="col-md-6">
+                    <article class="s07-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                        <div class="s07-avatar bg-img" role="img" aria-label="明教金毛獅王"
+                            style="background-image: url('/images_ai/avatars/avatar-xie-xun.png');"></div>
+                        <div>
+                            <h3>明教金毛獅王</h3>
+                            <p class="s07-role">謝遜 · 七傷與刀法</p>
+                            <ul>
+                                <li>七傷拳先練收力，獅吼功只在對練場裡用。</li>
+                                <li>學員招式走樣，當週即改，不把火氣滯留筋脈。</li>
+                                <li>屠龍刀法只教根基沉穩能判斷奪刀時機的人。</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- S08課程方案（原程式保留，不刪除）
+    <section id="08" class="position-relative">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <dl class="row">
+                        <dt class="col-sm-3">AI發揮:課程方案</dt>
+                        <dd class="col-sm-9">A description list is perfect for defining terms.</dd>
+
+                        <dt class="col-sm-3">AI發揮:方案內容</dt>
+                        <dd class="col-sm-9">
+                          <p>Definition for the term.</p>
+                          <p>And some more placeholder definition text.</p>
+                        </dd>
+
+                        <dt class="col-sm-3">AI發揮:方案價格</dt>
+                        <dd class="col-sm-9">This definition is short, so no extra paragraphs or anything.</dd>
+
+                        <dt class="col-sm-3 text-truncate">AI發揮:</dt>
+                        <dd class="col-sm-9">This can be useful when space is tight. Adds an ellipsis at the end.</dd>
+
+                        <dt class="col-sm-3">AI發揮:</dt>
+                        <dd class="col-sm-9">
+                          <dl class="row">
+                            <dt class="col-sm-4">Nested definition list</dt>
+                            <dd class="col-sm-8">I heard you like definition lists. Let me put a definition list inside your definition list.</dd>
+                          </dl>
+                        </dd>
+                      </dl>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-end">
+            <div class="col-md-5 position-absolute top-0 bottom-0 bg-img d-none d-md-block" style="background-image: url('/images_ai/yitian-ming-cult-heroes.png');"></div>
+        </div>
+    </section>
+    -->
+
+    <!-- S08 九陽入門班：左文右圖，原價劃掉、特價為主 -->
+    <section id="s08">
+        <div class="s08-visual bg-img d-none d-md-block" style="background-image: url('/images_ai/yitian-ming-cult-heroes.png');"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7 s08-body">
+                    <p class="s08-en wow animate__fadeInLeft" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">光明頂 · 方案</p>
+                    <h2 class="s08-title wow animate__fadeInLeft" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">九陽入門班</h2>
+                    <dl class="s08-list wow animate__fadeInLeft" data-wow-duration="1s" data-wow-delay="0.3s" data-wow-offset="0" data-wow-iteration="1">
+                        <dt>課程方案</dt>
+                        <dd>一季十二週。從調息、步伐走到能自己練完一段九陽入門，不一次把整本秘笈交出去。</dd>
+                        <dt>方案內容</dt>
+                        <dd>
+                            <p>每週一次對練，招式走樣當週就改。</p>
+                            <p>含心法筆記、課後提問，以及開班前的一次問功，依根基決定要不要進聖火令。</p>
+                        </dd>
+                        <dt>方案價格</dt>
+                        <dd class="s08-price">
+                            <del class="s08-was">原價 NT$18,000</del>
+                            <span class="s08-now"><small>特價</small>NT$12,800</span>
+                        </dd>
+                        <dt>上課時段</dt>
+                        <dd>平日晚上或假日上午。開班前依你方便的縣市排定，不必一次決定整期課表。</dd>
+                        <dt>適合對象</dt>
+                        <dd>
+                            <dl class="s08-nested">
+                                <dt>入門</dt>
+                                <dd>還沒練過內功、想先把步伐和呼吸站穩的人。</dd>
+                                <dt>先不收</dt>
+                                <dd>站不穩就想直接進聖火令或屠龍刀法的人，會先安排問功。</dd>
+                            </dl>
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- S09地圖和資料收集相關 -->
+     <section id="09">
+        <div class="row">
+            <div class="col-md-6 wow animate__fadeInLeft" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4328.776868047391!2d120.61008126462119!3d24.16987568815514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34693e048d342aa9%3A0x2b6f18a6783fa3b!2z5Yue5YuV6YOo5Yue5YuV5Yqb55m85bGV572y5Lit5b2w5oqV5YiG572y77yI6Ie65Lit6IG36KiT5bGA77yJ!5e0!3m2!1szh-TW!2stw!4v1796023213454!5m2!1szh-TW!2stw"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <div class="col-md-6 wow animate__fadeInRight" data-wow-duration="1s" data-wow-delay="0.15s" data-wow-offset="0" data-wow-iteration="1">
+                <div class="h4 fw-900 text-center my-3">課程諮詢</div>
+                    <div class="mb-3">
+                        <label for="s09-username" class="form-label">姓名</label>
+                        <input type="text" class="form-control" id="s09-username">
+                    </div>
+                    <div class="mb-3">
+                        <label for="s09-number" class="form-label">人數</label>
+                        <input type="number" min="1" max="10"class="form-control" id="s09-number">
+                    </div>
+                    <div class="mb-3">
+                        <select name="" id="" class="form-select form-select-lg">
+                            <option value="" class="text-center" selected disabled>請選擇課程</option>
+                            <option value="1">九陽入門班</option>
+                            <option value="2">乾坤大挪移入門班</option>
+                            <option value="3">太極拳入門班</option>
+                            <option value="4">聖火令入門班</option>
+                            <option value="5">屠龍刀法入門班</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <select name="" id="s09-select-city" class="form-select form-select-lg">
+                            <option value="" class="text-center" selected disabled>---請選擇上課點---</option>
+                            <option value="中原武林">中原武林</option>
+                            <option value="武當山">武當山</option>
+                            <option value="少室山">少室山</option>
+                            <option value="終南山">終南山</option>
+                            <option value="光明頂">光明頂</option>                        
+                            <option value="蒙古大都">蒙古大都</option>
+                            <option value="西域崑崙山">西域崑崙山</option>
+                            <option value="南詔大理">南詔大理</option>
+                            <option value="冰火島">冰火島</option>
+                        </select>
+                    </div>
+                    <div class="text-end mt-5">
+                        <button class="btn btn-secondary">取消</button>
+                        <button class="btn btn-primary">確認</button>
+                    </div>
+                </div>
+        </div>
+        
+            
+        </div>
+     </section>
+
+    <!-- S10 徵才區塊&聯絡我們（原程式保留，不刪除）
+    <section id="s10">
+        <div class="row">
+            <div class="col-md-6"
+                style="background-image: url('/images_ai/yitian-ming-cult-heroes.png');
+                height:600px; background-size: cover; background-position: -100px 0;">
+                <div class="row justify-content-end">
+                    <div class="col-md-8 text-white m-4 p-4"
+                        style="background-color: rgba(0, 0, 0, 0.3);">
+                        <small class="badge text-bg-danger">加入我們</small>
+                        <div class="h3">課程規劃數名</div>
+                        <p>工作內容，薪水，用條列式規定</p>
+                        <a href="#" class="btn btn-outline-danger">投遞履歷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6"
+                style="background-image: url('/images_ai/yitian-ming-cult-heroes.png');
+                height:600px;">
+                    <div class="col-md-8 text-white m-4 p-4"
+                        style="background-color: rgba(0, 0, 0, 0.3);">
+                        <small class="badge text-bg-danger">加入我們</small>
+                        <div class="h3">業務經理數名</div>
+                        <p>工作內容，薪水，學經歷用條列式規定</p>
+                        <a href="#" class="btn btn-outline-danger">加入我們</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- S10 徵才：左右兩張職缺，照片仍用同一張原圖 -->
+    <section id="s10">
+        <div class="row g-0">
+            <div class="col-md-6">
+                <div class="s10-panel s10-panel-plan bg-img" style="background-image: url('/images_ai/course-consultation-2lover.png');">
+                    <div class="s10-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s" data-wow-offset="0" data-wow-iteration="1">
+                        <p class="s10-badge">加入我們</p>
+                        <h2>課程規劃數名</h2>
+                        <ul>
+                            <li>工作內容：把九陽神功、乾坤大挪移、太極拳拆成十二週課表，每週都要交得出來。</li>
+                            <li>工作內容：依學員根基調難度，站不穩的人不直接排進聖火令。</li>
+                            <li>薪水：月俸新臺幣 42,000 元起，三個月後依帶班情形調整。</li>
+                        </ul>
+                        <a class="s10-btn" href="#09">投遞履歷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="s10-panel s10-panel-sales bg-img" style="background-image: url('/images_ai/course-frontend-purplelady.png');">
+                    <div class="s10-card wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.25s" data-wow-offset="0" data-wow-iteration="1">
+                        <p class="s10-badge">加入我們</p>
+                        <h2>業務經理數名</h2>
+                        <ul>
+                            <li>工作內容：接待新生問功，說明方案、原價與特價，並安排平日或假日班。</li>
+                            <li>學經歷：專科以上，能把一套武功講清楚，不誇大保證。</li>
+                            <li>薪水：月俸新臺幣 38,000 元起，另計當季招生。</li>
+                        </ul>
+                        <a class="s10-btn" href="#09">加入我們</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- s11  友站連結（原程式保留，不刪除）
+    <section id="s11">
+        <div class="container">
+            <ul class="nav">
+                <li class="nav-item">
+                    <a class="nav-link disabled fw-900">PowerBY 跨平台 2026.12</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">差勤系統</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">物料系統</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link disabled fw-900">台中市工業一路100號</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+    -->
+
+    <!-- S11 頁尾：年份、友站與地址 -->
+    <section id="s11">
+        <div class="container">
+            <div class="s11-bar wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s" data-wow-offset="0" data-wow-iteration="1">
+                <p class="s11-brand">光明頂武學班 · 跨平台 2026.12</p>
+                <ul class="s11-links">
+                    <li><a href="#" aria-current="page">差勤系統</a></li>
+                    <li><a href="#">物料系統</a></li>
+                </ul>
+                <p class="s11-addr"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>台中市工業一路100號</p>
+            </div>
+        </div>
+    </section>
+    <script src="js/jquery-4.0.0.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/counterup2@2.0.2/dist/index.js">	</script>
+    <script src="js/sweetalert2.all.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>
